@@ -1,0 +1,5 @@
+Hi! This is a practice session using Git and VS Code to create more changes to documents/files within the repository called git_test. 
+The one thing that I can already see going forward is the necessary repetition of the creation of directories, files and the destruction and or change to them. 
+Again, I think I'm starting to get the hang of Git at this point in the junction. I just have to continue to practice and practice implementation of the codes and commands. 
+I wonder if there is a spell check app or extension available for this program. I'll have to take a look later on. For nowk, I'll just have to do  my best to make sure I proofread as I type. 
+I'm going to close up the application. 
